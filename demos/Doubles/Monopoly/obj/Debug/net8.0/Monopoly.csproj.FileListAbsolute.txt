@@ -1,0 +1,11 @@
+C:\OpenText\Demos\Doubles\Monopoly\bin\Debug\net8.0\Monopoly.deps.json
+C:\OpenText\Demos\Doubles\Monopoly\bin\Debug\net8.0\Monopoly.dll
+C:\OpenText\Demos\Doubles\Monopoly\bin\Debug\net8.0\Monopoly.pdb
+C:\OpenText\Demos\Doubles\Monopoly\obj\Debug\net8.0\Monopoly.GeneratedMSBuildEditorConfig.editorconfig
+C:\OpenText\Demos\Doubles\Monopoly\obj\Debug\net8.0\Monopoly.AssemblyInfoInputs.cache
+C:\OpenText\Demos\Doubles\Monopoly\obj\Debug\net8.0\Monopoly.AssemblyInfo.cs
+C:\OpenText\Demos\Doubles\Monopoly\obj\Debug\net8.0\Monopoly.csproj.CoreCompileInputs.cache
+C:\OpenText\Demos\Doubles\Monopoly\obj\Debug\net8.0\Monopoly.dll
+C:\OpenText\Demos\Doubles\Monopoly\obj\Debug\net8.0\refint\Monopoly.dll
+C:\OpenText\Demos\Doubles\Monopoly\obj\Debug\net8.0\Monopoly.pdb
+C:\OpenText\Demos\Doubles\Monopoly\obj\Debug\net8.0\ref\Monopoly.dll

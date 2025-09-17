@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\OpenText\\Demos\\reqnroll\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D995FD0-3016-4708-B989-BBE085CD2E28}|Monopoly\\Monopoly.csproj|c:\\opentext\\demos\\reqnroll\\monopoly\\features\\boardwalkrent.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8D995FD0-3016-4708-B989-BBE085CD2E28}|Monopoly\\Monopoly.csproj|solutionrelative:monopoly\\features\\boardwalkrent.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D995FD0-3016-4708-B989-BBE085CD2E28}|Monopoly\\Monopoly.csproj|c:\\opentext\\demos\\reqnroll\\monopoly\\stepdefinitions\\rentcalculationforboardwalkstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D995FD0-3016-4708-B989-BBE085CD2E28}|Monopoly\\Monopoly.csproj|solutionrelative:monopoly\\stepdefinitions\\rentcalculationforboardwalkstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D995FD0-3016-4708-B989-BBE085CD2E28}|Monopoly\\Monopoly.csproj|c:\\opentext\\demos\\reqnroll\\monopoly\\stepdefinitions\\chancecardstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D995FD0-3016-4708-B989-BBE085CD2E28}|Monopoly\\Monopoly.csproj|solutionrelative:monopoly\\stepdefinitions\\chancecardstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D995FD0-3016-4708-B989-BBE085CD2E28}|Monopoly\\Monopoly.csproj|c:\\opentext\\demos\\reqnroll\\monopoly\\features\\landonchance.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8D995FD0-3016-4708-B989-BBE085CD2E28}|Monopoly\\Monopoly.csproj|solutionrelative:monopoly\\features\\landonchance.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RentCalculationForBoardwalkStepDefinitions.cs",
+              "DocumentMoniker": "C:\\OpenText\\Demos\\reqnroll\\Monopoly\\StepDefinitions\\RentCalculationForBoardwalkStepDefinitions.cs",
+              "RelativeDocumentMoniker": "Monopoly\\StepDefinitions\\RentCalculationForBoardwalkStepDefinitions.cs",
+              "ToolTip": "C:\\OpenText\\Demos\\reqnroll\\Monopoly\\StepDefinitions\\RentCalculationForBoardwalkStepDefinitions.cs",
+              "RelativeToolTip": "Monopoly\\StepDefinitions\\RentCalculationForBoardwalkStepDefinitions.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAUwEEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T19:46:01.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChanceCardStepDefinitions.cs",
+              "DocumentMoniker": "C:\\OpenText\\Demos\\reqnroll\\Monopoly\\StepDefinitions\\ChanceCardStepDefinitions.cs",
+              "RelativeDocumentMoniker": "Monopoly\\StepDefinitions\\ChanceCardStepDefinitions.cs",
+              "ToolTip": "C:\\OpenText\\Demos\\reqnroll\\Monopoly\\StepDefinitions\\ChanceCardStepDefinitions.cs",
+              "RelativeToolTip": "Monopoly\\StepDefinitions\\ChanceCardStepDefinitions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T19:45:36.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LandOnChance.feature",
+              "DocumentMoniker": "C:\\OpenText\\Demos\\reqnroll\\Monopoly\\Features\\LandOnChance.feature",
+              "RelativeDocumentMoniker": "Monopoly\\Features\\LandOnChance.feature",
+              "ToolTip": "C:\\OpenText\\Demos\\reqnroll\\Monopoly\\Features\\LandOnChance.feature",
+              "RelativeToolTip": "Monopoly\\Features\\LandOnChance.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-16T19:44:46.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BoardwalkRent.feature",
+              "DocumentMoniker": "C:\\OpenText\\Demos\\reqnroll\\Monopoly\\Features\\BoardwalkRent.feature",
+              "RelativeDocumentMoniker": "Monopoly\\Features\\BoardwalkRent.feature",
+              "ToolTip": "C:\\OpenText\\Demos\\reqnroll\\Monopoly\\Features\\BoardwalkRent.feature",
+              "RelativeToolTip": "Monopoly\\Features\\BoardwalkRent.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-16T19:43:13.342Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

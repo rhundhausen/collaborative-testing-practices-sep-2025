@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\OpenText\\Demos\\Doubles\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49159E-64BE-4F47-AC1D-E93A166655AA}|Monopoly.Tests\\Monopoly.Tests.csproj|c:\\opentext\\demos\\doubles\\monopoly.tests\\mocktests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD49159E-64BE-4F47-AC1D-E93A166655AA}|Monopoly.Tests\\Monopoly.Tests.csproj|solutionrelative:monopoly.tests\\mocktests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49159E-64BE-4F47-AC1D-E93A166655AA}|Monopoly.Tests\\Monopoly.Tests.csproj|c:\\opentext\\demos\\doubles\\monopoly.tests\\faketests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD49159E-64BE-4F47-AC1D-E93A166655AA}|Monopoly.Tests\\Monopoly.Tests.csproj|solutionrelative:monopoly.tests\\faketests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49159E-64BE-4F47-AC1D-E93A166655AA}|Monopoly.Tests\\Monopoly.Tests.csproj|c:\\opentext\\demos\\doubles\\monopoly.tests\\stubtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD49159E-64BE-4F47-AC1D-E93A166655AA}|Monopoly.Tests\\Monopoly.Tests.csproj|solutionrelative:monopoly.tests\\stubtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD49159E-64BE-4F47-AC1D-E93A166655AA}|Monopoly.Tests\\Monopoly.Tests.csproj|c:\\opentext\\demos\\doubles\\monopoly.tests\\dummytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD49159E-64BE-4F47-AC1D-E93A166655AA}|Monopoly.Tests\\Monopoly.Tests.csproj|solutionrelative:monopoly.tests\\dummytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328191E9-504A-41DD-AA1D-92D2FF06F311}|Monopoly\\Monopoly.csproj|c:\\opentext\\demos\\doubles\\monopoly\\monopoly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328191E9-504A-41DD-AA1D-92D2FF06F311}|Monopoly\\Monopoly.csproj|solutionrelative:monopoly\\monopoly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MockTests.cs",
+              "DocumentMoniker": "C:\\OpenText\\Demos\\Doubles\\Monopoly.Tests\\MockTests.cs",
+              "RelativeDocumentMoniker": "Monopoly.Tests\\MockTests.cs",
+              "ToolTip": "C:\\OpenText\\Demos\\Doubles\\Monopoly.Tests\\MockTests.cs",
+              "RelativeToolTip": "Monopoly.Tests\\MockTests.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA+wDIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T18:19:25.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FakeTests.cs",
+              "DocumentMoniker": "C:\\OpenText\\Demos\\Doubles\\Monopoly.Tests\\FakeTests.cs",
+              "RelativeDocumentMoniker": "Monopoly.Tests\\FakeTests.cs",
+              "ToolTip": "C:\\OpenText\\Demos\\Doubles\\Monopoly.Tests\\FakeTests.cs",
+              "RelativeToolTip": "Monopoly.Tests\\FakeTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T18:17:30.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StubTests.cs",
+              "DocumentMoniker": "C:\\OpenText\\Demos\\Doubles\\Monopoly.Tests\\StubTests.cs",
+              "RelativeDocumentMoniker": "Monopoly.Tests\\StubTests.cs",
+              "ToolTip": "C:\\OpenText\\Demos\\Doubles\\Monopoly.Tests\\StubTests.cs",
+              "RelativeToolTip": "Monopoly.Tests\\StubTests.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T18:15:17.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DummyTests.cs",
+              "DocumentMoniker": "C:\\OpenText\\Demos\\Doubles\\Monopoly.Tests\\DummyTests.cs",
+              "RelativeDocumentMoniker": "Monopoly.Tests\\DummyTests.cs",
+              "ToolTip": "C:\\OpenText\\Demos\\Doubles\\Monopoly.Tests\\DummyTests.cs",
+              "RelativeToolTip": "Monopoly.Tests\\DummyTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T18:13:43.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Monopoly.cs",
+              "DocumentMoniker": "C:\\OpenText\\Demos\\Doubles\\Monopoly\\Monopoly.cs",
+              "RelativeDocumentMoniker": "Monopoly\\Monopoly.cs",
+              "ToolTip": "C:\\OpenText\\Demos\\Doubles\\Monopoly\\Monopoly.cs",
+              "RelativeToolTip": "Monopoly\\Monopoly.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T18:12:24.634Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
